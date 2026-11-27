@@ -1,0 +1,9 @@
+[{
+  "modid": "claudeclient",
+  "name": "Claude Client",
+  "description": "Unofficial dark-themed PvP/HUD client. Not affiliated with Anthropic.",
+  "version": "${version}",
+  "mcversion": "1.8.9",
+  "logoFile": "assets/claudeclient/icon.png",
+  "authorList": ["You"]
+}]
